@@ -1,13 +1,7 @@
 1. Dlaczego „sudo” npm install -g @angular/cli
-2. Nie pracujemy na branch master, tworzymy branch np. Dev gdzie otagowujemy sprawdzony kod i następnie merchujemy, tworzymy kolejna temwatyczna gałąź
+2. Nie pracujemy na branch master, tworzymy inny branch, gdzie otagowujemy sprawdzony kod i następnie merge'ujemy do master. Pracujemy na gałęzi tematycznej.
 
 
 
-
-
-
-
-
-
-Tworzenie nowej gałęzi i przełączenie ana nią
-git checkout -b dev
+GIT
+Tworzenie nowej gałęzi z jednoczesnym przełączeniu na nią (git checkout -b dev)
